@@ -1,0 +1,18 @@
+name: Promote buyrawpeptide.com (IndexNow auto-submit)
+
+on:
+  schedule:
+    # 每周一 03:30 UTC = 北京时间周一 11:30
+    - cron: '30 3 * * 1'
+  workflow_dispatch:
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Submit sitemap URLs to IndexNow
+        run: python promote_buyrawpeptide.py

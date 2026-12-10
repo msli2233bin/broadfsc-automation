@@ -17,6 +17,8 @@ to our public product catalogue and Telegram channel.
 - **FAQ:** https://msli2233bin.github.io/broadfsc-automation/peptide-seo/faq.html
 - **Telegram channel:** https://t.me/rtpeptide_official
 - **Official site:** https://rawpeptidemfg.com
+- **Wholesale store (live):** https://buyrawpeptide.com — 113 research peptides, 99%+ purity, COA included, USDT/Alibaba payment, worldwide shipping
+- **Store Telegram:** https://t.me/rawpeptide · **WhatsApp:** https://wa.me/12019188554
 
 ## What This Repo Automates
 
