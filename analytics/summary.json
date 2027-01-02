@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T19:27:25.620867Z",
+  "generated_at": "2027-01-02T00:53:01.439826Z",
   "period": {
-    "today": "2027-01-01",
-    "yesterday": "2026-12-31",
-    "week_ago": "2026-12-25",
-    "month_ago": "2026-12-02"
+    "today": "2027-01-02",
+    "yesterday": "2027-01-01",
+    "week_ago": "2026-12-26",
+    "month_ago": "2026-12-03"
   },
   "totals": {
     "posts_today": 0,
